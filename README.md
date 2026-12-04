@@ -110,3 +110,4 @@ Functions and modules · classes and objects · inheritance concepts · lists an
 - Export a monthly expense report as a PDF
 - Add separate budgets for different categories
 - Move data storage from CSV files to SQLite
+.
